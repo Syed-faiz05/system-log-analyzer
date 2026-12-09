@@ -1,0 +1,17 @@
+SYSTEM LOG ANALYSIS & ERROR REPORT
+==================================
+Total Log Entries: 8
+
+Log Level Counts
+----------------
+INFO: 3
+WARNING: 2
+ERROR: 3
+
+Repeated Errors
+---------------
+ERROR: Database connection failed -> 2
+
+Most Frequent Error(s)
+----------------------
+ERROR: Database connection failed -> 2

@@ -1,0 +1,8 @@
+INFO: Application started
+INFO: User logged in
+WARNING: High memory usage
+ERROR: Database connection failed
+INFO: Request completed
+ERROR: Payment processing failed
+WARNING: Disk space running low
+ERROR: Database connection failed
